@@ -27,8 +27,8 @@ set(PRINT_VERSION_TWEAK 0)
 set(PRINT_VERSION ${PRINT_VERSION_MAJOR}.${PRINT_VERSION_MINOR}.${PRINT_VERSION_PATCH}.${PRINT_VERSION_TWEAK})
 set(PRINT_VERSION_STRING "v${PRINT_VERSION}")
 ```
-#### 3. Создание файлов описанияD
-ESCRIPTION – краткое описание пакета
+#### 3. Создание файлов описания
+DESCRIPTION – краткое описание пакета
 ChangeLog.md – журнал изменений для RPM-пакета
 ```bush
 cat > DESCRIPTION <<EOF
