@@ -18,7 +18,7 @@ jobs:
     
     - name: Run container and test
       run: |
-        mkdir logs
+        mkdir -p logs
         echo -e "test1\ntest2\ntest3" | docker run -i -v "$(pwd)/logs/:/home/logs/" logger
         cat logs/log.txt
     
