@@ -1,0 +1,29 @@
+name: Docker CI
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  docker:
+    runs-on: ubuntu-latest
+    
+    steps:
+    - uses: actions/checkout@v4
+    
+    - name: Build Docker image
+      run: docker build -t logger .
+    
+    - name: Run container and test
+      run: |
+        mkdir logs
+        echo -e "test1\ntest2\ntest3" | docker run -i -v "$(pwd)/logs/:/home/logs/" logger
+        cat logs/log.txt
+    
+    - name: Check logs
+      run: |
+        grep "test1" logs/log.txt
+        grep "test2" logs/log.txt
+        grep "test3" logs/log.txt
