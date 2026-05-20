@@ -41,7 +41,7 @@ endif()
 
 if(BUILD_TESTS)
   enable_testing()
-  hunter_add_package(GTest)
+ # hunter_add_package(GTest)
   find_package(GTest CONFIG REQUIRED)
   
   file(GLOB TEST_SOURCES tests/*.cpp)
