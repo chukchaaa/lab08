@@ -17,3 +17,8 @@ TEST(Print, InFileStream)
 
   EXPECT_EQ(result, text);
 }
+
+int main(int argc, char **argv) {
+    ::testing::InitGoogleTest(&argc, argv);
+    return RUN_ALL_TESTS();
+}

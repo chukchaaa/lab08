@@ -2,3 +2,7 @@ _build/
 file.txt
 _build/
 file.txt
+_builds/
+_install/
+_logs/
+*.tar.gz
